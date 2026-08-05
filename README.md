@@ -4,7 +4,6 @@
 - 📊 Aspiring **Data Analyst** — passionate about turning raw data into decisions that actually move the needle
 - 🔍 Actively exploring roles in analytics, BI, and data-driven problem solving
 - 🧩 Sudoku solver by hobby, pattern finder by instinct
-- 🏸 Badminton court is my reset button
 
 ---
 
